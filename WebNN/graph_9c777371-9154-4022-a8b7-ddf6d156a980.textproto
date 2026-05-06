@@ -1,0 +1,120 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "gatherOutput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 12
+                      }
+                      values {
+                        value: 12
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "gatherInput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 12
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 12
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt32
+                    m_shape {
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_gather {
+                  new {
+                    m_label: ""
+                    m_indices_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_axis: 0
+                    m_input_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

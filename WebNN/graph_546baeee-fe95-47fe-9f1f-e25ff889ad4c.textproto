@@ -1,0 +1,683 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "output"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "inputA"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kInt8
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 5
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_dequantize_linear {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 4
+                      }
+                    }
+                    m_scale_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                    m_zero_point_operand_id {
+                      new {
+                        m_id: 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_quantize_linear {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 8
+                      }
+                    }
+                    m_scale_operand_id {
+                      new {
+                        m_id: 6
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 5
+                      }
+                    }
+                    m_zero_point_operand_id {
+                      new {
+                        m_id: 7
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_dequantize_linear {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 11
+                      }
+                    }
+                    m_scale_operand_id {
+                      new {
+                        m_id: 9
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 8
+                      }
+                    }
+                    m_zero_point_operand_id {
+                      new {
+                        m_id: 10
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_element_wise_binary {
+                  new {
+                    m_label: ""
+                    m_rhs_operand_id {
+                      new {
+                        m_id: 4
+                      }
+                    }
+                    m_output_operand_id {
+                      new {
+                        m_id: 12
+                      }
+                    }
+                    m_lhs_operand_id {
+                      new {
+                        m_id: 11
+                      }
+                    }
+                    m_kind: ElementWiseBinary_Kind_kMul
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_quantize_linear {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 15
+                      }
+                    }
+                    m_scale_operand_id {
+                      new {
+                        m_id: 13
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 12
+                      }
+                    }
+                    m_zero_point_operand_id {
+                      new {
+                        m_id: 14
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_dequantize_linear {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_scale_operand_id {
+                      new {
+                        m_id: 16
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 15
+                      }
+                    }
+                    m_zero_point_operand_id {
+                      new {
+                        m_id: 17
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

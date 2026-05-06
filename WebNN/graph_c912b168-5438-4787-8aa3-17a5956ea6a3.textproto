@@ -1,0 +1,349 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "convTranspose2dOutput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 7
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "convTranspose2dInput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 7
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_transpose {
+                  new {
+                    m_label: ""
+                    m_permutation {
+                      values {
+                        value: 0
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                    m_output_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_conv2d {
+                  new {
+                    m_label: ""
+                    m_kind: Conv2d_Kind_kTransposed
+                    m_output_operand_id {
+                      new {
+                        m_id: 4
+                      }
+                    }
+                    m_filter_operand_id {
+                      new {
+                        m_id: 3
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                    m_strides {
+                      new {
+                        m_width: 3
+                        m_height: 3
+                      }
+                    }
+                    m_padding {
+                      new {
+                        m_ending {
+                          new {
+                            m_width: 1
+                            m_height: 1
+                          }
+                        }
+                        m_beginning {
+                          new {
+                            m_width: 1
+                            m_height: 1
+                          }
+                        }
+                      }
+                    }
+                    m_groups: 1
+                    m_dilations {
+                      new {
+                        m_width: 1
+                        m_height: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_transpose {
+                  new {
+                    m_label: ""
+                    m_permutation {
+                      values {
+                        value: 0
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 4
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

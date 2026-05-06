@@ -1,0 +1,206 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "splitOutput1"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "splitOutput2"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "splitInput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 6
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 6
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 2
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_split {
+                  new {
+                    m_label: ""
+                    m_axis: 0
+                    m_input_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                    m_output_operand_ids {
+                      values {
+                        value {
+                          new {
+                            m_id: 0
+                          }
+                        }
+                      }
+                      values {
+                        value {
+                          new {
+                            m_id: 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

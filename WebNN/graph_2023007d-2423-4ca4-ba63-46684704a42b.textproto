@@ -1,0 +1,172 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "gemmOutput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 5
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 5
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "inputA"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 4
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 4
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 4
+                      }
+                      values {
+                        value: 5
+                      }
+                      values {
+                        value: 4
+                      }
+                      values {
+                        value: 5
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kConstant
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 5
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 5
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_gemm {
+                  new {
+                    m_label: ""
+                    m_a_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_a_transpose: false
+                    m_beta: -11.6852198
+                    m_alpha: 1
+                    m_b_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                    m_b_transpose: false
+                    m_c_operand_id {
+                      new {
+                        m_id: 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

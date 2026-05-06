@@ -1,0 +1,132 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "hardSigmoidOutput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 4
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 4
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "hardSigmoidInput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 4
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 4
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_hard_sigmoid {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_beta: 0.436186045
+                    m_input_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                    m_alpha: -0.785423279
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

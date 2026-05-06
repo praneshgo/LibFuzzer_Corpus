@@ -1,0 +1,118 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "reshapeOutput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 24
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 1
+                      }
+                      values {
+                        value: 24
+                      }
+                      values {
+                        value: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "reshapeInput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat32
+                    m_shape {
+                      values {
+                        value: 24
+                      }
+                      values {
+                        value: 24
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_reshape {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_input_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456

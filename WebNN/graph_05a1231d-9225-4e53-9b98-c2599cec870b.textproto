@@ -1,0 +1,208 @@
+actions {
+  create_graph {
+    graph_info {
+      new {
+        m_operands {
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kOutput
+                m_name: "whereOutput"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "inputCondition"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kUint8
+                    m_shape {
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "inputTrueValue"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_kind: Operand_Kind_kInput
+                m_name: "inputFalseValue"
+                m_descriptor {
+                  new {
+                    m_data_type: MojoLPM_DataType_kFloat16
+                    m_shape {
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 2
+                      }
+                      values {
+                        value: 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_input_operands {
+          values {
+            value {
+              new {
+                m_id: 1
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_id: 2
+              }
+            }
+          }
+          values {
+            value {
+              new {
+                m_id: 3
+              }
+            }
+          }
+        }
+        m_operations {
+          values {
+            value {
+              new {
+                m_where {
+                  new {
+                    m_label: ""
+                    m_output_operand_id {
+                      new {
+                        m_id: 0
+                      }
+                    }
+                    m_condition_operand_id {
+                      new {
+                        m_id: 1
+                      }
+                    }
+                    m_false_value_operand_id {
+                      new {
+                        m_id: 3
+                      }
+                    }
+                    m_true_value_operand_id {
+                      new {
+                        m_id: 2
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        m_output_operands {
+          values {
+            value {
+              new {
+                m_id: 0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+seed_for_input_data: 123456
