@@ -7,7 +7,7 @@ actions {
         id: 1
         m_operands: {
           values { value { new { id: 1 m_kind: 0 m_name: "input" m_descriptor { new { id: 1 m_data_type: 0 m_shape { values { value: 2 } values { value: 4 } values { value: 8 } values { value: 8 } } m_pending_permutation {} } } } } }
-          values { value { new { id: 2 m_kind: 2 m_name: "output" m_descriptor { new { id: 2 m_data_type: 0 m_shape { values { value: 1 } values { value: 2 } values { value: 4 } values { value: 4 } } m_pending_permutation {} } } } } }
+          values { value { new { id: 2 m_kind: 2 m_name: "output" m_descriptor { new { id: 2 m_data_type: 0 m_shape { values { value: 1 } values { value: 2 } values { value: 2 } values { value: 2 } } m_pending_permutation {} } } } } }
         }
         m_input_operands { values { value { new { id: 0 m_id: 0 } } } }
         m_output_operands { values { value { new { id: 1 m_id: 1 } } } }
